@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoesera | Premium Footwear</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f8f8f8;
+}
+header {
+background: black;
+color: white;
+padding: 20px;
+text-align: center;
+}
+nav {
+display: flex;
+justify-content: center;
+background: #222;
+padding: 10px;
+flex-wrap: wrap;
+}
+nav a {
+color: white;
+margin: 10px;
+text-decoration: none;
+font-weight: bold;
+}
+nav a:hover {
+color: #f0a500;
+}
+.hero {
+background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') no-repeat center/cover;
+height: 350px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+color: white;
+text-align: center;
+}
+.hero h2 {
+font-size: 36px;
+margin: 0;
+}
+.hero p {
+font-size: 18px;
+margin: 10px 0;
+}
+.hero .btn {
+background: #f0a500;
+color: black;
+margin-top: 10px;
+}
+.container {
+padding: 20px;
+text-align: center;
+}
+.products {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 20px;
+padding: 20px;
+}
+.card {
+background: white;
+padding: 15px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+transition: transform 0.3s;
+}
+.card:hover {
+transform: translateY(-5px);
+}
+.card img {
+width: 100%;
+border-radius: 10px;
+}
+.card h3 {
+margin: 10px 0;
+}
+.btn {
+display: inline-block;
+padding: 10px 15px;
+background: black;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+margin-top: 10px;
+}
+.about, .contact {
+padding: 30px;
+background: white;
+margin: 20px;
+border-radius: 10px;
+}
+footer {
+background: black;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SHOESERA</h1>
+<p>Step into Style 👟</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>New Collection 2026</h2>
+<p>Trendy | Comfortable | Affordable</p>
+<a href="#products" class="btn">Shop Now</a>
+</div>
+
+<div class="container" id="products">
+<h2>Our Products</h2>
+</div>
+
+<div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600180758890-6f3c4e4a5c4b" alt="Shoe">
+<h3>Running Shoes</h3>
+<p>Comfortable & Stylish</p>
+<a href="#" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1528701800489-20be3c4f8f47" alt="Shoe">
+<h3>Sneakers</h3>
+<p>Trendy Everyday Wear</p>
+<a href="#" class="btn">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="Shoe">
+<h3>Formal Shoes</h3>
+<p>Perfect for Occasions</p>
+<a href="#" class="btn">Buy Now</a>
+</div>
+</div>
+
+<div class="about" id="about">
+<h2>About Us</h2>
+<p>Shoesera is a modern footwear brand offering stylish and comfortable shoes for every occasion. Our mission is to provide high-quality shoes at affordable prices.</p>
+</div>
+
+<div class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>Email: shoesera@gmail.com</p>
+<p>Phone: +92 300 1234567</p>
+</div>
+
+<footer>
+<p>© 2026 Shoesera | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
